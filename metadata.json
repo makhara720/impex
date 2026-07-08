@@ -1,0 +1,6 @@
+{
+  "name": "იმპექსი აფთიაქი - Impex Pharmacy",
+  "description": "იმპექსი აფთიაქის ინტერაქტიული პორტალი: იისფერი დღეების ფასდაკლებები, პროდუქციის კატალოგი, ფილიალის ინფორმაცია და AI ჯანმრთელობისა და სილამაზის ასისტენტი.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

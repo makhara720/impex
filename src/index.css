@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "Fira Code", monospace;
+  
+  --color-impex-50: #f5f2ff;
+  --color-impex-100: #eae4ff;
+  --color-impex-200: #d7cdff;
+  --color-impex-300: #bbaaff;
+  --color-impex-400: #9c7eff;
+  --color-impex-500: #7b4eff;
+  --color-impex-600: #662eff;
+  --color-impex-700: #551be3;
+  --color-impex-800: #4614bf;
+  --color-impex-900: #3a119c;
+  --color-impex-950: #22076b;
+}
+
+/* Custom global overrides for high-end aesthetic */
+body {
+  background-color: #faf9ff;
+  color: #1e1b29;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d7cdff;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bbaaff;
+}
+
